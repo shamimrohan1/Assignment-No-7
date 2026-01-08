@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "User is unable to log in with correct credentials.",
+    "customer": "Rahim Ahmed",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-12-20T10:15:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Password reset not working",
+    "description": "Password reset email is not being delivered.",
+    "customer": "Karim Hossain",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-12-21T09:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Page loading slowly",
+    "description": "Dashboard page takes too long to load.",
+    "customer": "Nusrat Jahan",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-12-18T14:45:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Payment failed",
+    "description": "Payment fails even though balance is sufficient.",
+    "customer": "Tanvir Islam",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-12-22T11:10:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Account suspended mistakenly",
+    "description": "Customer account was suspended without reason.",
+    "customer": "Sadia Akter",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-12-23T08:20:00Z"
+  },
+  {
+    "id": 6,
+    "title": "UI alignment issue",
+    "description": "Buttons overlap on mobile devices.",
+    "customer": "Imran Khan",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-12-17T16:00:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Notification not received",
+    "description": "User does not receive email notifications.",
+    "customer": "Farhana Rahman",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2025-12-24T13:40:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Profile update error",
+    "description": "Error occurs while updating profile information.",
+    "customer": "Sabbir Alam",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-12-25T10:05:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Search not returning results",
+    "description": "Search functionality shows no results.",
+    "customer": "Mehedi Hasan",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-12-19T12:55:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Server timeout error",
+    "description": "Frequent server timeout during peak hours.",
+    "customer": "Anika Sultana",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-12-26T09:00:00Z"
+  },
+  {
+    "id": 11,
+    "title": "File upload failed",
+    "description": "Large files fail to upload.",
+    "customer": "Rafiul Islam",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-12-27T15:25:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Logout button not working",
+    "description": "Clicking logout does nothing.",
+    "customer": "Mim Chowdhury",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-12-16T17:35:00Z"
+  }
+]
